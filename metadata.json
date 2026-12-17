@@ -1,0 +1,6 @@
+{
+  "name": "Islamicity Logistics Hub",
+  "description": "Platform ERP & WMS cerdas berdaya terbaik untuk manajemen multi-gudang fisik, pengadaan & vendor suppliers, generator barcode/QR code produk, transfer antar-gudang (Surat Jalan/DO), serta audit stok opname terpadu.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
